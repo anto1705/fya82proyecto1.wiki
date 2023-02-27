@@ -1,0 +1,1 @@
+Como idea principal tenemos hacer un cargador que funcione con energía renovable.
