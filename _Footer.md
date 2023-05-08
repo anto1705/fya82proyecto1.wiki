@@ -1,0 +1,1 @@
+el grupo como tal se a decidido por un  proyecto llamado cargador solar que consiste en un cargador solar que no necesite electricidad nos pusimos de acuerdo con este proyecto pue nos parece que es un proyecto interesante e útil el cual nos va a servir en una que otra ocasión en fin no discutimos mucho del tema pues ya tenemos claro que vamos hacer   
