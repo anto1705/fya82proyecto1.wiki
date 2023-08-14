@@ -2,7 +2,6 @@ Proyecto
 
 **Por**: 
 * Antonietta Margarita Nava Vera
-* Yakelin Sánchez Jaramillo
 * Jheilleth Pamela Florez Barragan
 
 **Grado**: 08 02
